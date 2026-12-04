@@ -408,6 +408,229 @@
      "testo": "¡Hola, soy el croco! En italiano, mi nombre viene del griego. Florezco cuando todavía hace frío, a veces entre la nieve. De un tipo de croco se saca el azafrán: se usan los filamentos rojos de la flor, recogidos a mano. Hacen falta muchísimos para un solo gramo, por eso el azafrán es tan caro. Da el color amarillo al risotto a la milanesa."
     }
    }
+  },
+  {
+   "id": "melograno",
+   "nomeScientifico": "Punica granatum",
+   "immagine": "immagini/melograno.jpg",
+   "lingue": {
+    "it": {
+     "nome": "melograno",
+     "testo": "Ciao, sono il melograno! Il mio nome viene da «mela granata», cioè una mela piena di semi. In latino mi chiamano Punica granatum: punica vuol dire «cartaginese», perché i Romani mi conobbero a Cartagine. Ho fiori rossi e in autunno il mio frutto si riempie di semi rossi e succosi, buoni da mangiare.",
+     "etimologia": "da «mela granata», cioè mela con tanti semi (in latino malum granatum)",
+     "curiosita": "Secondo il mito, Persefone mangiò dei semi di melograno e per questo dovette tornare ogni anno negli inferi. È la stessa dea della leggenda della menta."
+    },
+    "ro": {
+     "nome": "rodiu",
+     "testo": "Bună, eu sunt rodiul! Numele meu în italiană, «melograno», vine de la «mela granata», un măr plin de semințe. În latină mă numesc Punica granatum: punica înseamnă «cartaginez», pentru că romanii m-au cunoscut la Cartagina. Am flori roșii, iar toamna fructul meu se umple cu semințe roșii și zemoase, bune de mâncat."
+    },
+    "ru": {
+     "nome": "гранат",
+     "testo": "Привет, я гранат! По-итальянски моё имя — «melograno», от «mela granata», то есть «яблоко, полное зёрен». По-латыни меня зовут Punica granatum: «punica» значит «карфагенский», потому что римляне узнали меня в Карфагене. У меня красные цветы, а осенью мой плод наполняется красными сочными зёрнами, которые вкусно есть."
+    },
+    "sq": {
+     "nome": "shega",
+     "testo": "Përshëndetje, unë jam shega! Emri im në italisht, «melograno», vjen nga «mela granata», një mollë plot me fara. Në latinisht më quajnë Punica granatum: punica do të thotë «kartagjenas», sepse romakët më njohën në Kartagjenë. Kam lule të kuqe dhe në vjeshtë fruti im mbushet me fara të kuqe e të lëngshme, të mira për t’u ngrënë."
+    },
+    "ar": {
+     "nome": "رمّان",
+     "testo": "مرحبًا، أنا الرمّان! اسمي بالإيطالية «melograno» يأتي من «mela granata»، أي تفاحة مليئة بالبذور. وباللاتينية يسمّونني Punica granatum: وكلمة punica تعني «قرطاجي»، لأن الرومان عرفوني في قرطاج. لديّ أزهار حمراء، وفي الخريف تمتلئ ثمرتي ببذور حمراء وعصيرية، لذيذة للأكل."
+    },
+    "es": {
+     "nome": "granado",
+     "testo": "¡Hola, soy el granado! Mi nombre en italiano, «melograno», viene de «mela granata», una manzana llena de semillas. En latín me llaman Punica granatum: punica significa «cartaginesa», porque los romanos me conocieron en Cartago. Tengo flores rojas y en otoño mi fruto se llena de semillas rojas y jugosas, buenas para comer."
+    }
+   }
+  },
+  {
+   "id": "anthurium",
+   "nomeScientifico": "Anthurium andraeanum",
+   "aula": "3A2",
+   "immagine": "immagini/anthurium.jpg",
+   "lingue": {
+    "it": {
+     "nome": "Anthurium",
+     "testo": "",
+     "scheda": [
+      {
+       "t": "Da dove viene il nome",
+       "x": "Il nome del genere, Anthurium, viene dal greco: ánthos vuol dire «fiore» e ourá «coda». La «coda» è la spiga gialla al centro (si chiama spadice), dove stanno i veri fiori, minuscoli. Andraeanum ricorda Édouard André (1840-1911), botanico e orticoltore francese. In italiano si dice anche anturio."
+      },
+      {
+       "t": "Da dove viene la pianta",
+       "x": "Foreste tropicali umide della Colombia e dell’Ecuador, in America del Sud. In natura cresce spesso come epifita, cioè appoggiata ai tronchi degli alberi, nell’ombra calda e umida del bosco."
+      },
+      {
+       "t": "Luce e posizione",
+       "x": "Luce intensa ma indiretta: vicino a una finestra, ma senza sole diretto, che brucia le foglie. Teme il freddo: sta bene sopra i 18 °C. Ama l’aria umida, quindi lontano da termosifoni e correnti d’aria."
+      },
+      {
+       "t": "Acqua",
+       "x": "Acqua regolare in primavera e in estate, poca in inverno. Annaffia quando la superficie del terriccio è asciutta e non lasciare acqua ferma nel sottovaso: troppa acqua fa marcire le radici."
+      },
+      {
+       "t": "Terriccio e nutrienti",
+       "x": "Terriccio leggero e soffice, che lascia scorrere l’acqua (per esempio con corteccia e perlite, come quello delle orchidee). Concime liquido diluito, per orchidee, circa ogni due settimane da primavera ad autunno."
+      },
+      {
+       "t": "Da sapere",
+       "x": "La parte rossa e lucida non è un fiore: è una foglia modificata, chiamata spata. La pianta è tossica se mangiata e la linfa può irritare pelle e bocca: lavati le mani dopo averla toccata."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "pothos",
+   "nomeScientifico": "Epipremnum aureum",
+   "aula": "3A2",
+   "immagine": "immagini/pothos.jpg",
+   "lingue": {
+    "it": {
+     "nome": "Pothos",
+     "testo": "",
+     "scheda": [
+      {
+       "t": "Da dove viene il nome",
+       "x": "Epipremnum viene dal greco: epí «sopra» e prémnon «tronco», perché è una rampicante che sale sui tronchi degli alberi. Aureum in latino vuol dire «dorato», per il giallo delle sue foglie. Il nome comune, pothos, viene da Pothos aureus, il vecchio nome con cui fu descritta nel 1880."
+      },
+      {
+       "t": "Da dove viene la pianta",
+       "x": "Isola di Moorea, nella Polinesia francese (Oceano Pacifico). Oggi vive allo stato selvatico in molte foreste tropicali, dove si arrampica sugli alberi con le radici aeree."
+      },
+      {
+       "t": "Luce e posizione",
+       "x": "Luce brillante ma indiretta, senza sole diretto. Sopporta anche poca luce, ma allora le foglie perdono le macchie gialle. Ama il caldo e un po’ di umidità."
+      },
+      {
+       "t": "Acqua",
+       "x": "Acqua moderata: nella stagione calda lascia asciugare la superficie del terriccio tra un’annaffiatura e l’altra, in inverno annaffia meno. Troppa acqua fa marcire le radici e annerire il bordo delle foglie."
+      },
+      {
+       "t": "Terriccio e nutrienti",
+       "x": "Terriccio universale che lascia scorrere bene l’acqua. Concime per piante verdi, diluito, indicativamente una volta al mese in primavera e in estate."
+      },
+      {
+       "t": "Da sapere",
+       "x": "Si riproduce facilmente: un rametto messo in acqua mette radici. Contiene cristalli di ossalato di calcio, quindi è tossica se mangiata e può irritare bocca e pelle."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "ananas",
+   "nomeScientifico": "Ananas comosus",
+   "aula": "2A3",
+   "immagine": "immagini/ananas.jpg",
+   "lingue": {
+    "it": {
+     "nome": "Ananas",
+     "testo": "",
+     "scheda": [
+      {
+       "t": "Da dove viene il nome",
+       "x": "Ananas viene dalla parola nanas della lingua tupì, parlata in Brasile, che significa «frutto eccellente». Comosus in latino vuol dire «con il ciuffo»: è il ciuffo di foglie in cima al frutto. In inglese si chiama pineapple, «mela di pino», perché il frutto somiglia a una pigna."
+      },
+      {
+       "t": "Da dove viene la pianta",
+       "x": "America del Sud, nella zona tra il Brasile meridionale e il Paraguay (i bacini dei fiumi Paraná e Paraguay), dove era coltivata dalle popolazioni indigene molto prima dell’arrivo degli europei."
+      },
+      {
+       "t": "Luce e posizione",
+       "x": "Tanta luce, anche sole diretto per diverse ore. Ama il caldo e teme il freddo e il gelo."
+      },
+      {
+       "t": "Acqua",
+       "x": "Poca acqua: appartiene alla famiglia delle Bromeliacee e resiste bene alla siccità. Annaffia solo quando il terriccio è asciutto; l’acqua ferma fa marcire le radici."
+      },
+      {
+       "t": "Terriccio e nutrienti",
+       "x": "Terriccio molto drenante, per esempio mescolato a sabbia o corteccia. Concime diluito per piante verdi o per bromeliacee, poco e solo in primavera e in estate."
+      },
+      {
+       "t": "Da sapere",
+       "x": "L’ananas non cresce su un albero: è un’erba perenne con le foglie a rosetta, spesso con la punta spinosa. In casa dà frutti piccoli, più decorativi che gustosi."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "palma-nana",
+   "nomeScientifico": "Chamaedorea elegans",
+   "aula": "2A3",
+   "immagine": "immagini/palma-nana.jpg",
+   "lingue": {
+    "it": {
+     "nome": "Palma nana",
+     "testo": "",
+     "scheda": [
+      {
+       "t": "Da dove viene il nome",
+       "x": "Chamaedorea viene dal greco: chamái vuol dire «a terra, in basso» e dôrea «dono»; si pensa che il nome ricordi la piccola statura di queste palme. Elegans in latino significa «elegante». Si chiama anche palma di montagna; in inglese è la parlour palm (palma da salotto) o good luck palm, da cui «palma della fortuna»."
+      },
+      {
+       "t": "Da dove viene la pianta",
+       "x": "Foreste pluviali del Messico meridionale e del Guatemala, in America centrale, dove cresce nel sottobosco, all’ombra di alberi molto più alti."
+      },
+      {
+       "t": "Luce e posizione",
+       "x": "Luce moderata o debole, anche indiretta: niente sole diretto, che scotta le foglie. Sopporta l’aria secca ma preferisce un po’ di umidità. Teme il gelo."
+      },
+      {
+       "t": "Acqua",
+       "x": "Terriccio appena umido, mai bagnato: annaffia quando la superficie si asciuga ed evita i ristagni. Le foglie che diventano marroni possono dipendere da troppa o troppo poca acqua, oppure da sole diretto."
+      },
+      {
+       "t": "Terriccio e nutrienti",
+       "x": "Terriccio ricco di humus che lascia scorrere bene l’acqua. Concime diluito circa una volta al mese in primavera e in estate."
+      },
+      {
+       "t": "Da sapere",
+       "x": "Cresce lentamente. Ci sono piante maschio e piante femmina. Tra le palme da appartamento è considerata di bassa tossicità, ma non va comunque mangiata."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "calancola",
+   "nomeScientifico": "Kalanchoe blossfeldiana",
+   "aula": "3B1",
+   "immagine": "immagini/calancola.jpg",
+   "lingue": {
+    "it": {
+     "nome": "Calancola",
+     "testo": "",
+     "scheda": [
+      {
+       "t": "Da dove viene il nome",
+       "x": "Kalanchoe viene da un nome cinese, ripreso dal botanico francese Michel Adanson; secondo alcune fonti vuol dire «ciò che cade a terra e cresce», perché i piccoli rametti caduti mettono radici. Blossfeldiana ricorda Robert Blossfeld (1882-1945), orticoltore tedesco che nel 1932 fece conoscere la pianta nel mondo."
+      },
+      {
+       "t": "Da dove viene la pianta",
+       "x": "Madagascar, grande isola africana nell’Oceano Indiano: cresce sugli altopiani di montagna."
+      },
+      {
+       "t": "Luce e posizione",
+       "x": "È una pianta succulenta, cioè ha foglie carnose che immagazzinano acqua. Vuole molta luce, anche qualche ora di sole, e temperature miti, senza gelo."
+      },
+      {
+       "t": "Acqua",
+       "x": "Poca acqua: aspetta che il terriccio sia asciutto. Con troppa acqua radici e fusto marciscono; evita di bagnare le foglie e di lasciare acqua nel sottovaso."
+      },
+      {
+       "t": "Terriccio e nutrienti",
+       "x": "Terriccio per piante grasse, molto drenante (con sabbia o perlite). Concime diluito per piante grasse circa ogni tre o quattro settimane durante la crescita, poco o niente in inverno."
+      },
+      {
+       "t": "Da sapere",
+       "x": "I colori che vedi sono tanti piccoli fiori. Per rifiorire ha bisogno di giornate corte, cioè di molte ore di buio. È tossica per cani e gatti se ingerita: tienila lontana dagli animali."
+      }
+     ]
+    }
+   }
   }
  ]
 }

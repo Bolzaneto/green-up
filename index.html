@@ -127,6 +127,8 @@ body[data-sec="dati"]{--accent:var(--c-dati);--accent-ink:#fff}
 .mini{margin-top:2rem;border:2px solid var(--c-fasi);border-radius:4px;padding:.8rem 1rem;background:var(--surface);--accent:var(--c-fasi)}
 .mini h2{font-size:1.25rem;margin-bottom:.4rem}.mini .ptext{margin:0 0 .5rem}
 .mini a{color:var(--c-fasi);font-weight:700}
+.aula{font-weight:700;color:var(--accent);margin:0 0 .9rem}
+.soon{border:2px dashed var(--line);border-radius:4px;padding:.7rem .9rem;color:var(--muted);margin:.6rem 0 0}
 </style>
 </head>
 <body>
@@ -164,20 +166,24 @@ function stopAudio(){ if(audio){ audio.pause(); audio=null; } }
 function placeholder(cls,msg){ return h("div",{class:cls+" ph",text:msg}); }
 
 function renderPiante(){
-  stopAudio(); document.title=DATA.titolo;
+  stopAudio(); document.title="Le piante – "+DATA.titolo;
   app.textContent="";
-  app.appendChild(h("h1",{class:"sec-title",text:"Le piante dell’orto"}));
+  app.appendChild(h("h1",{class:"sec-title",text:"Le piante"}));
   app.appendChild(h("p",{class:"hint",text:ui(lang,"scegli")}));
-  var ul=h("ul",{class:"list"});
-  DATA.piante.forEach(function(p){
-    var l=pickLang(p), info=p.lingue[l];
-    var img=h("img",{class:"thumb",src:p.immagine,alt:"",loading:"lazy"});
-    img.onerror=function(){ img.replaceWith(h("div",{class:"thumb ph",text:"🌿"})); };
-    var a=h("a",{href:"#"+p.id},img,
-      h("span",null,h("span",{class:"nm",lang:l,dir:dirOf(l),text:info.nome}),h("span",{class:"sci",text:p.nomeScientifico})));
-    ul.appendChild(h("li",null,a));
+  [["Nell’orto",function(p){return !p.aula;}],["Nelle aule",function(p){return !!p.aula;}]].forEach(function(g){
+    var L=DATA.piante.filter(g[1]); if(!L.length) return;
+    app.appendChild(h("h2",{class:"sub",text:g[0]}));
+    var ul=h("ul",{class:"list"});
+    L.forEach(function(p){
+      var l=pickLang(p), info=p.lingue[l];
+      var img=h("img",{class:"thumb",src:p.immagine,alt:"",loading:"lazy"});
+      img.onerror=function(){ img.replaceWith(h("div",{class:"thumb ph",text:"🌿"})); };
+      var a=h("a",{href:"#"+p.id},img,
+        h("span",null,h("span",{class:"nm",lang:l,dir:dirOf(l),text:info.nome}),h("span",{class:"sci",text:p.nomeScientifico+(p.aula?" · aula "+p.aula:"")})));
+      ul.appendChild(h("li",null,a));
+    });
+    app.appendChild(ul);
   });
-  app.appendChild(ul);
 }
 
 function renderPlant(p){
@@ -195,6 +201,7 @@ function renderPlant(p){
   var card=h("div",{class:"label",dir:dirOf(l),lang:l});
   card.appendChild(h("h2",{text:info.nome}));
   card.appendChild(h("div",{class:"sci",dir:"ltr",lang:"la",text:p.nomeScientifico}));
+  if(p.aula) card.appendChild(h("p",{class:"aula",text:"Si trova in aula "+p.aula}));
 
   var fs=h("fieldset",{class:"langs",dir:"ltr"},h("legend",{text:ui(l,"lingua")}));
   Object.keys(p.lingue).forEach(function(code){
@@ -202,7 +209,7 @@ function renderPlant(p){
     b.onclick=function(){ lang=code; try{localStorage.setItem("greenup-lang",code);}catch(e){} renderPlant(p); };
     fs.appendChild(b);
   });
-  card.appendChild(fs);
+  if(Object.keys(p.lingue).length>1) card.appendChild(fs);
 
   var msg=h("p",{class:"msg"});
   var play=h("button",{type:"button",class:"play"});
@@ -232,9 +239,11 @@ function renderPlant(p){
       else { audio.pause(); setLabel(false); }
     };
   });
-  card.appendChild(play); card.appendChild(msg);
+  if(info.testo){ card.appendChild(play); card.appendChild(msg); }
 
-  card.appendChild(h("p",{class:"sec",lang:l,text:info.testo}));
+  if(info.testo) card.appendChild(h("p",{class:"sec",lang:l,text:info.testo}));
+  else card.appendChild(h("p",{class:"soon",text:"Presto qui parlerà la pianta: il testo lo stanno scrivendo gli studenti. Intanto trovi le informazioni principali."}));
+  (info.scheda||[]).forEach(function(r){ card.appendChild(h("div",{class:"sec"},h("b",{text:r.t}),h("p",{lang:l,text:r.x}))); });
   if(info.etimologia) card.appendChild(h("div",{class:"sec"},h("b",{text:ui(l,"origine")||"Origine del nome"}),h("p",{text:info.etimologia})));
   if(info.curiosita) card.appendChild(h("div",{class:"sec"},h("b",{text:ui(l,"curiosita")||"Curiosità"}),h("p",{lang:l,text:info.curiosita})));
   app.appendChild(card);
