@@ -8,8 +8,33 @@
    "stato": "fatto",
    "periodo": "",
    "descrizione": "Il progetto è scritto: obiettivi, aree del cortile e attività per il benessere.",
-   "avanzamento": "",
-   "foto": []
+   "avanzamento": "Prima attività: osserviamo e misuriamo lo spazio esterno dove pianteremo.",
+   "foto": [
+    {
+     "file": "fasi/foto 1 osservazione.jpg",
+     "didascalia": "Osservazione dello spazio"
+    },
+    {
+     "file": "fasi/foto 2 osservazione.jpg",
+     "didascalia": "Osservazione dello spazio"
+    },
+    {
+     "file": "fasi/foto 3 misurazione.jpg",
+     "didascalia": "Misurazione"
+    },
+    {
+     "file": "fasi/foto 4 compilazione scheda.jpg",
+     "didascalia": "Compilazione della scheda"
+    },
+    {
+     "file": "fasi/foto 5 terreno dettaglio.jpg",
+     "didascalia": "Il terreno da vicino"
+    },
+    {
+     "file": "fasi/foto 6 il campione.jpg",
+     "didascalia": "Il campione di terreno"
+    }
+   ]
   },
   {
    "id": "cartellone",
